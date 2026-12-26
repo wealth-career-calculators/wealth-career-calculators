@@ -2,4 +2,4 @@
 
 Free interactive calculators for wealth, FIRE, career and local business growth.
 
-Batch 12: 240 calculator pages live of 500 from the Store #4 500-page matrix, canonical base https://wealth-career-calculators.github.io/wealth-career-calculators/. CTAs point to masfaz.gumroad.com only. Published via GitHub Pages (main, root).
+Batch 13: 260 calculator pages live of 500 from the Store #4 500-page matrix, canonical base https://wealth-career-calculators.github.io/wealth-career-calculators/. CTAs point to masfaz.gumroad.com only. Published via GitHub Pages (main, root).
